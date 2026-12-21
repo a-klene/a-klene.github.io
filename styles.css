@@ -1,11 +1,8 @@
-@font-face { font-family: atk; src: url('graphics/AtkinsonHyperlegibleNext-Regular.ttf'); }
-
 body {
   font-family: sans-serif;
   line-height:1.5;
   background-color:#26428b;
   margin: auto;
-  font-family:atk;
   width: 19em;
   color:beige;
   padding:1em;
